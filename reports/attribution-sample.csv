@@ -1,0 +1,5 @@
+diff_id,drug_text,unit_contribution,batch_contribution,time_contribution,conclusion
+D-ATTR-001,阿莫西林胶囊,100%,0%,0%,单位口径差异→找药库
+D-ATTR-002,布洛芬缓释胶囊,0%,100%,0%,批次不一致→找供应商
+D-ATTR-003,复方甘草片,0%,0%,100%,跨账期退药→找HIS
+D-ATTR-004,维生素C片,不可归因,不可归因,不可归因,换算比与时间缺失→人工

@@ -1,0 +1,27 @@
+{
+  "case_id": "G-N-TIME001",
+  "input": {
+    "drug_text": "跨账期退药1",
+    "drug_code_his": "YP000456",
+    "dispense": {
+      "event_time": "2026-11-18 21:00:00",
+      "doc_no": "CK1",
+      "period": "202611"
+    },
+    "return": {
+      "event_time": "2026-11-19 07:00:00",
+      "doc_no": "CK1",
+      "period": "202612"
+    }
+  },
+  "expected_verdict": "时点差",
+  "expected_basis": "R7",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "时点差",
+    "annotator_b": "时点差",
+    "adjudicated": "时点差",
+    "agreement": true,
+    "note": "退药时点差"
+  }
+}

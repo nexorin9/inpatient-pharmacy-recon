@@ -1,0 +1,29 @@
+{
+  "case_id": "G-P000",
+  "input": {
+    "drug_text": "测试药品0",
+    "drug_code_his": "YP000123",
+    "ledger": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "一致",
+  "expected_basis": "R1",
+  "is_negative": false,
+  "annotation": {
+    "annotator_a": "一致",
+    "annotator_b": "一致",
+    "adjudicated": "一致",
+    "agreement": true,
+    "note": "数量单位一致"
+  }
+}

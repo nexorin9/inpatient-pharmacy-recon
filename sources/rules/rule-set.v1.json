@@ -1,0 +1,71 @@
+{
+  "version": "1.0",
+  "effective_business_date": "2026-11-18",
+  "change_reason": "initial：依据 spec.md §5 R1–R9 建表",
+  "rules": [
+    {
+      "rule_id": "R1",
+      "name": "药品实体同一性/数量差",
+      "basis": "卫生部令第53号第三十七条四查十对；〔2018〕14号§2",
+      "operator": "归一后四元组逐项相等",
+      "decidability": "可判定"
+    },
+    {
+      "rule_id": "R2",
+      "name": "编码结构校验",
+      "basis": "医保发〔2019〕55号附件第4部分",
+      "operator": "正则+位数+字符集",
+      "decidability": "可判定"
+    },
+    {
+      "rule_id": "R3",
+      "name": "改变计价单位多收费",
+      "basis": "医保违规负面清单§3.3（国务院令735号第38条第3项）",
+      "operator": "单位集合+换算后金额相等",
+      "decidability": "可判定"
+    },
+    {
+      "rule_id": "R4",
+      "name": "串换药品",
+      "basis": "医保违规负面清单§1第38条第4项",
+      "operator": "编码集合做差",
+      "decidability": "可判定"
+    },
+    {
+      "rule_id": "R5",
+      "name": "超量/重复开药",
+      "basis": "医保违规负面清单§1第38条第2项",
+      "operator": "比值标记不定性",
+      "decidability": "部分可判定"
+    },
+    {
+      "rule_id": "R6",
+      "name": "追溯登记义务",
+      "basis": "国务院令442号第四十一条+第四十八条",
+      "operator": "按药品类别分级",
+      "decidability": "部分可判定"
+    },
+    {
+      "rule_id": "R7",
+      "name": "退药时点差",
+      "basis": "无官方条款直接支撑",
+      "operator": "跨账期→待确认",
+      "decidability": "不可判定"
+    },
+    {
+      "rule_id": "R8",
+      "name": "批次差",
+      "basis": "无官方条款直接支撑",
+      "operator": "批号不一致→待确认",
+      "decidability": "不可判定"
+    },
+    {
+      "rule_id": "R9",
+      "name": "拆零发药一对多",
+      "basis": "442号令第四十一条+处方管理办法第三十七条",
+      "operator": "三重收敛不唯一即拒判",
+      "decidability": "部分可判定"
+    }
+  ],
+  "changes": []
+}

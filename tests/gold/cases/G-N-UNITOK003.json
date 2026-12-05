@@ -1,0 +1,29 @@
+{
+  "case_id": "G-N-UNITOK003",
+  "input": {
+    "drug_text": "阿莫西林胶囊",
+    "drug_code_his": "YP000123",
+    "ledger": {
+      "quantity": 240,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 10,
+      "unit": "盒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "一致",
+  "expected_basis": "R3",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "一致",
+    "annotator_b": "一致",
+    "adjudicated": "一致",
+    "agreement": true,
+    "note": "单位不同换算后一致"
+  }
+}

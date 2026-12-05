@@ -1,0 +1,10 @@
+连通体检 3 个来源：
+  [warn] his-pharmacy [jdbc] 凭据未配置：HIS_DB_URL（run 取数将跳过该来源）（config_error）
+  [ok] pharmacy-ledger [xlsx] 样本可读（inbox/pharmacy-ledger.xlsx）
+  [ok] vendor-settlement [csv] 样本可读（inbox/vendor-settlement.csv）
+体检结论：全部可用（1 个 warn）
+连通体检 3 个来源：
+  [warn] his-pharmacy [jdbc] 凭据未配置：HIS_DB_URL（run 取数将跳过该来源）（config_error）
+  [ok] pharmacy-ledger [xlsx] 样本可读（inbox/pharmacy-ledger.xlsx）
+  [fail] vendor-settlement [csv] 来源文件不存在（config_error）
+体检结论：1 个来源 fail，1 个 warn

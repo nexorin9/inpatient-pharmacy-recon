@@ -1,0 +1,29 @@
+{
+  "case_id": "G-N-SPEC007",
+  "input": {
+    "drug_text": "阿莫西林胶囊 0.25g*31粒",
+    "drug_code_his": "YP000777",
+    "ledger": {
+      "quantity": 240,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 107,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "数量差",
+  "expected_basis": "R1",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "数量差",
+    "annotator_b": "数量差",
+    "adjudicated": "数量差",
+    "agreement": true,
+    "note": "同名不同规格"
+  }
+}

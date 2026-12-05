@@ -1,0 +1,29 @@
+{
+  "case_id": "G-N-BATCH001",
+  "input": {
+    "drug_text": "批次不一致1",
+    "drug_code_his": "YP000456",
+    "ledger": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B02",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "批次差",
+  "expected_basis": "R8",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "批次差",
+    "annotator_b": "批次差",
+    "adjudicated": "批次差",
+    "agreement": true,
+    "note": "批次不一致"
+  }
+}

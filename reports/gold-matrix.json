@@ -1,0 +1,11 @@
+{
+  "TP": 18,
+  "FP": 0,
+  "FN": 0,
+  "TN": 24,
+  "REJECTED": 16,
+  "DEFERRED": 8,
+  "precision": 1.0,
+  "recall": 1.0,
+  "reject_rate": 0.5714
+}

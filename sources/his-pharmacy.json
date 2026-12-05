@@ -1,0 +1,46 @@
+{
+  "name": "his-pharmacy",
+  "display_name": "HIS 药房发药退药流水（只读视图）",
+  "event_type": "dispense",
+  "incremental_key": "出库流水号+行号",
+  "connection": {
+    "type": "jdbc",
+    "driver_class_name_env": "HIS_DB_DRIVER",
+    "url_env": "HIS_DB_URL",
+    "user_env": "HIS_DB_USER",
+    "password_env": "HIS_DB_PASSWORD",
+    "query": "SELECT d.out_no AS doc_no, d.row_no AS source_row_no, d.drug_code AS drug_code, d.drug_name AS drug_text, d.spec AS spec_text, d.unit AS unit, d.batch_no AS batch_no, d.qty AS quantity, d.event_type AS event_type, d.event_time AS event_time FROM v_pharm_dispense d WHERE d.biz_date = ?",
+    "read_only": true,
+    "connect_timeout_ms": 5000,
+    "socket_timeout_ms": 15000,
+    "ssl_mode": "prefer"
+  },
+  "credential_env": {
+    "url": "HIS_DB_URL",
+    "user": "HIS_DB_USER",
+    "password": "HIS_DB_PASSWORD",
+    "driver_class_name": "HIS_DB_DRIVER"
+  },
+  "columns": {
+    "doc_no": "出库流水号",
+    "source_row_no": "行号",
+    "drug_code": "药品编码",
+    "drug_text": "药品名称",
+    "spec_text": "规格",
+    "unit": "单位",
+    "batch_no": "批号",
+    "quantity": "数量",
+    "event_type": "业务类型",
+    "event_time": "业务时间"
+  },
+  "unit_conversions": {
+    "default": {
+      "粒": { "base": "粒", "ratio": 1 },
+      "片": { "base": "片", "ratio": 1 },
+      "支": { "base": "支", "ratio": 1 },
+      "瓶": { "base": "瓶", "ratio": 1 },
+      "袋": { "base": "袋", "ratio": 1 }
+    },
+    "by_drug": {}
+  }
+}

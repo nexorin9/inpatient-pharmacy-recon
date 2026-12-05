@@ -1,0 +1,30 @@
+{
+  "case_id": "G-N-DIRTY002",
+  "input": {
+    "drug_text": "",
+    "drug_code_his": "YP000789",
+    "ledger": {
+      "quantity": null,
+      "unit": "",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": "待补",
+      "unit": "",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    },
+    "dirty": true
+  },
+  "expected_verdict": "不可判定",
+  "expected_basis": "R2",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "不可判定",
+    "annotator_b": "不可判定",
+    "adjudicated": "不可判定",
+    "agreement": true,
+    "note": "脏行缺列"
+  }
+}

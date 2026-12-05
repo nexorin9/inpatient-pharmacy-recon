@@ -1,0 +1,45 @@
+{
+  "name": "vendor-settlement",
+  "display_name": "供应商配送结算单",
+  "event_type": "settlement",
+  "incremental_key": "结算单号+行号",
+  "connection": {
+    "type": "csv",
+    "file": "vendor-settlement.csv",
+    "charset": "GB18030",
+    "delimiter": ",",
+    "quote": "\"",
+    "header_rows": 1,
+    "fallback_dir": "tests/samples"
+  },
+  "credential_env": {},
+  "columns": {
+    "doc_no": "结算单号",
+    "vendor": "供应商名称",
+    "drug_code": "药品编码",
+    "drug_text": "药品名称",
+    "spec_text": "规格",
+    "unit": "单位",
+    "batch_no": "批号",
+    "quantity": "数量",
+    "unit_price": "单价",
+    "amount": "金额",
+    "event_time": "结算日期",
+    "source_doc_ref": "出库单号"
+  },
+  "unit_conversions": {
+    "default": {
+      "粒": { "base": "粒", "ratio": 1 },
+      "片": { "base": "片", "ratio": 1 },
+      "支": { "base": "支", "ratio": 1 },
+      "瓶": { "base": "瓶", "ratio": 1 },
+      "袋": { "base": "袋", "ratio": 1 }
+  },
+    "by_drug": {
+      "YP000123": { "盒": { "base": "粒", "ratio": 24 } },
+      "YP000789": { "盒": { "base": "粒", "ratio": 20 } },
+      "YP000321": { "盒": { "base": "粒", "ratio": 12 } },
+      "YP002345": { "盒": { "base": "片", "ratio": 100 } }
+  }
+  }
+  }

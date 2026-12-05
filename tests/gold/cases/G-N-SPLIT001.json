@@ -1,0 +1,30 @@
+{
+  "case_id": "G-N-SPLIT001",
+  "input": {
+    "drug_text": "拆零一对多1",
+    "drug_code_his": "YP000456",
+    "ledger": {
+      "quantity": 240,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 10,
+      "unit": "盒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    },
+    "split": true
+  },
+  "expected_verdict": "不可判定",
+  "expected_basis": "R9",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "不可判定",
+    "annotator_b": "不可判定",
+    "adjudicated": "不可判定",
+    "agreement": true,
+    "note": "拆零归属不唯一"
+  }
+}

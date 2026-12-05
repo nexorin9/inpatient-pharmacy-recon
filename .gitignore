@@ -1,0 +1,39 @@
+# 运行时与构建产物
+target/
+out/
+logs/
+data/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+
+# Python 缓存（本项目以 Java 为主，留给脚本化工具链）
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 其它构建产物
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+*.log
+*.tmp
+*.temp
+
+# round 元数据（不进项目仓库）
+score.json
+
+# 投递目录里的真实院内导出（只保留 .gitkeep）
+inbox/*
+!inbox/.gitkeep
+
+# 注意：qrcode.jpg 与 tests/samples/ 下的脱敏必要样例不得被排除

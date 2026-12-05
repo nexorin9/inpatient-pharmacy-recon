@@ -1,0 +1,44 @@
+=== diff-table.csv（真实导出，脱敏样例）===
+﻿diff_id,diff_type,drug_text,drug_code,quantity_his,quantity_ledger,quantity_vendor,unit,batch_no,basis_rule,basis_clause,source_file,source_row_no,source_quote,verdict
+Dc57937c7bc,单位换算差,阿莫西林胶囊,YP000123,,240 粒,10 盒,盒,SAMPLE-BATCH-A01,R3,domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）,tests/samples/vendor-settlement.csv,2,"SAMPLE-PS20261118-001,示例供应商A,YP000123,阿莫西林胶囊,0.25g*24粒,盒,SAMPLE-BATCH-A01,10,12.50,125.00,2026-11-18,SAMPLE-CK20261118-0031",硬差异
+Dfb4115cc3f,数量差,头孢曲松钠注射液,YP000456,,8 支,10 支,支,SAMPLE-BATCH-B02,R1,domain/corpus/prescribing/rx_mgmt_measure（卫生部令第53号《处方管理办法》）第三十七条「四查十对」；domain/rules/处方审核规则体系.md〔2018〕14号 §2,tests/samples/vendor-settlement.csv,3,"SAMPLE-PS20261118-001,示例供应商A,YP000456,头孢曲松钠注射液,1g*10支,支,SAMPLE-BATCH-B02,10,18.80,188.00,2026-11-18,SAMPLE-CK20261118-0031",硬差异
+D082f7e6431,单位换算差,布洛芬缓释胶囊,YP000789,,100 粒,5 盒,盒,SAMPLE-BATCH-C03,R3,domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）,tests/samples/vendor-settlement.csv,4,"SAMPLE-PS20261118-001,示例供应商A,YP000789,布洛芬缓释胶囊,0.3g*20粒,盒,SAMPLE-BATCH-C03,5,21.40,107.00,2026-11-18,SAMPLE-CK20261118-0032",硬差异
+D3bf37372c6,单位换算差,㐀蒿鳖软胶囊,YP000321,,36 粒,3 盒,盒,SAMPLE-BATCH-D04,R3,domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）,tests/samples/vendor-settlement.csv,5,"SAMPLE-PS20261118-002,示例供应商A,YP000321,㐀蒿鳖软胶囊,0.5g*12粒,盒,SAMPLE-BATCH-D04,3,35.60,106.80,2026-11-18,SAMPLE-CK20261118-0034",硬差异
+D271cc48e4a,数量差,复方氨基酸注射液,YP000654,,100 瓶,20 瓶,瓶,SAMPLE-BATCH-E05,R1,domain/corpus/prescribing/rx_mgmt_measure（卫生部令第53号《处方管理办法》）第三十七条「四查十对」；domain/rules/处方审核规则体系.md〔2018〕14号 §2,tests/samples/vendor-settlement.csv,6,"SAMPLE-PS20261118-002,示例供应商A,YP000654,复方氨基酸注射液,250ml*5瓶,瓶,SAMPLE-BATCH-E05,20,46.20,924.00,2026-11-18,SAMPLE-CK20261118-0035",硬差异
+
+=== unmatched-manual.csv ===
+﻿diff_id,reason_type,drug_text,drug_code,unit,batch_no,source_file,source_row_no,source_quote,need_from,need_material
+D3da0ede3e9,未对齐,结算单有、药库台账没有：复方甘草片（YP002345，结算单第 8 行）,,,,,,,HIS,核对药品编码与字典映射，补正确编码或规格
+D94d94ca44a,未对齐,药库台账有、结算单没有：氯化钠注射液（YP001001，台账第 9 行）,,,,,,,HIS,核对药品编码与字典映射，补正确编码或规格
+
+=== 差异说明.md 片段 ===
+# 药房差异处理单 · 差异说明（2026-11-18）
+
+## 一、差异汇总
+
+| 差异类型 | 条数 | 占比 |
+|---|---:|---:|
+| 单位换算差 | 3 | 60% |
+| 数量差 | 2 | 40% |
+| 合计 | 5 | 100% |
+
+## 二、TOP 差异药品
+
+- **阿莫西林胶囊**：1 条；台账 240 粒 / 结算 10 盒；依据 R3 domain/rules/医保违规负面清单.md…
+- **头孢曲松钠注射液**：1 条；台账 8 支 / 结算 10 支；依据 R1 domain/corpus/prescribin…
+- **布洛芬缓释胶囊**：1 条；台账 100 粒 / 结算 5 盒；依据 R3 domain/rules/医保违规负面清单.md…
+
+## 三、待确认事项
+
+- 需 HIS 确认：2 条
+待确认合计 2 条（不计入硬差异统计）。
+
+## 四、依据可核对条目
+
+- T-Dc57937c7bc：差异行 Dc57937c7bc → 规则 R3 → 依据「domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）」 → 来源 tests/samples/vendor-settlement.csv:2 → 原文「SAMPLE-PS20261118-001,示例供应商A,YP000123,阿莫西林胶囊,0.25g*24粒,盒,SAMPLE-BATCH-A01,10,12.50,125.00,2026-11-18,SAMPLE-CK20261118-0031」
+- T-Dfb4115cc3f：差异行 Dfb4115cc3f → 规则 R1 → 依据「domain/corpus/prescribing/rx_mgmt_measure（卫生部令第53号《处方管理办法》）第三十七条「四查十对」；domain/rules/处方审核规则体系.md〔2018〕14号 §2」 → 来源 tests/samples/vendor-settlement.csv:3 → 原文「SAMPLE-PS20261118-001,示例供应商A,YP000456,头孢曲松钠注射液,1g*10支,支,SAMPLE-BATCH-B02,10,18.80,188.00,2026-11-18,SAMPLE-CK20261118-0031」
+- T-D082f7e6431：差异行 D082f7e6431 → 规则 R3 → 依据「domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）」 → 来源 tests/samples/vendor-settlement.csv:4 → 原文「SAMPLE-PS20261118-001,示例供应商A,YP000789,布洛芬缓释胶囊,0.3g*20粒,盒,SAMPLE-BATCH-C03,5,21.40,107.00,2026-11-18,SAMPLE-CK20261118-0032」
+- T-D3bf37372c6：差异行 D3bf37372c6 → 规则 R3 → 依据「domain/rules/医保违规负面清单.md §3.3「超标准收费：……改变计价单位多收费」（源自《医疗保障基金使用监督管理条例》国务院令第735号 第38条第3项）」 → 来源 tests/samples/vendor-settlement.csv:5 → 原文「SAMPLE-PS20261118-002,示例供应商A,YP000321,㐀蒿鳖软胶囊,0.5g*12粒,盒,SAMPLE-BATCH-D04,3,35.60,106.80,2026-11-18,SAMPLE-CK20261118-0034」
+- T-D271cc48e4a：差异行 D271cc48e4a → 规则 R1 → 依据「domain/corpus/prescribing/rx_mgmt_measure（卫生部令第53号《处方管理办法》）第三十七条「四查十对」；domain/rules/处方审核规则体系.md〔2018〕14号 §2」 → 来源 tests/samples/vendor-settlement.csv:6 → 原文「SAMPLE-PS20261118-002,示例供应商A,YP000654,复方氨基酸注射液,250ml*5瓶,瓶,SAMPLE-BATCH-E05,20,46.20,924.00,2026-11-18,SAMPLE-CK20261118-0035」
+
+## 五、人工结论

@@ -1,0 +1,29 @@
+{
+  "case_id": "G-N-FORM005",
+  "input": {
+    "drug_text": "布洛芬5",
+    "drug_code_his": "YP000888",
+    "ledger": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 100,
+      "unit": "片",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "单位换算差",
+  "expected_basis": "R3",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "单位换算差",
+    "annotator_b": "单位换算差",
+    "adjudicated": "单位换算差",
+    "agreement": true,
+    "note": "同名不同剂型"
+  }
+}

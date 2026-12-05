@@ -1,0 +1,9 @@
+来源  pharmacy-ledger     [ok] 读 1 行 → 取数 1 条，脏行 0 条
+来源  vendor-settlement   [ok] 读 1 行 → 取数 1 条，脏行 0 条
+
+没有差异
+  三个来源都读到了，数量与单位对得上；没有需要人工处理的条目
+导出包 out/2026-11-22/
+  diff-table.csv  0 条差异
+  unmatched-manual.csv  0 条人工清单
+  manifest.json  run_id=R93f899dde57b

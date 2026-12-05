@@ -1,0 +1,30 @@
+{
+  "case_id": "G-N-SUB000",
+  "input": {
+    "drug_text": "串换药品0",
+    "drug_code_his": "YP000123",
+    "ledger": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 100,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    },
+    "substitute": true
+  },
+  "expected_verdict": "串换",
+  "expected_basis": "R4",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "串换",
+    "annotator_b": "串换",
+    "adjudicated": "串换",
+    "agreement": true,
+    "note": "串换"
+  }
+}

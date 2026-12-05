@@ -1,0 +1,116 @@
+{
+  "version": "1.0",
+  "source": "院内药品字典（脱敏样例，人工构造）",
+  "drugs": [
+    {
+      "drug_code_his": "YP000123",
+      "drug_code_nhsa": "XJ000000000000000000001",
+      "generic_name": "阿莫西林胶囊",
+      "alias_names": "阿莫仙;Amoxicillin",
+      "dosage_form": "胶囊",
+      "spec_text": "0.25g*24粒",
+      "package_ratio": 24,
+      "base_unit": "粒"
+    },
+    {
+      "drug_code_his": "YP000456",
+      "drug_code_nhsa": "XJ000000000000000000002",
+      "generic_name": "头孢曲松钠注射液",
+      "alias_names": "罗氏芬;头孢曲松",
+      "dosage_form": "注射剂",
+      "spec_text": "1g*10支",
+      "package_ratio": 10,
+      "base_unit": "支"
+    },
+    {
+      "drug_code_his": "YP000789",
+      "drug_code_nhsa": "XJ000000000000000000003",
+      "generic_name": "布洛芬缓释胶囊",
+      "alias_names": "芬必得;布洛芬",
+      "dosage_form": "胶囊",
+      "spec_text": "0.3g*20粒",
+      "package_ratio": 20,
+      "base_unit": "粒"
+    },
+    {
+      "drug_code_his": "YP000321",
+      "drug_code_nhsa": "XJ000000000000000000004",
+      "generic_name": "㐀蒿鳖软胶囊",
+      "alias_names": "青蒿鳖甲",
+      "dosage_form": "胶囊",
+      "spec_text": "0.5g*12粒",
+      "package_ratio": 12,
+      "base_unit": "粒"
+    },
+    {
+      "drug_code_his": "YP000654",
+      "drug_code_nhsa": "XJ000000000000000000005",
+      "generic_name": "复方氨基酸注射液",
+      "alias_names": "氨基酸",
+      "dosage_form": "注射剂",
+      "spec_text": "250ml*5瓶",
+      "package_ratio": 5,
+      "base_unit": "瓶"
+    },
+    {
+      "drug_code_his": "YP000888",
+      "drug_code_nhsa": "XJ000000000000000000006",
+      "generic_name": "维生素C片",
+      "alias_names": "维C;抗坏血酸",
+      "dosage_form": "片剂",
+      "spec_text": "0.1g*100片",
+      "package_ratio": 100,
+      "base_unit": "片"
+    },
+    {
+      "drug_code_his": "YP002345",
+      "drug_code_nhsa": "XJ000000000000000000007",
+      "generic_name": "复方甘草片",
+      "alias_names": "甘草片",
+      "dosage_form": "片剂",
+      "spec_text": "0.3g*100片",
+      "package_ratio": 100,
+      "base_unit": "片"
+    },
+    {
+      "drug_code_his": "YP000777",
+      "drug_code_nhsa": "XJ000000000000000000008",
+      "generic_name": "头孢呋辛酯片",
+      "alias_names": "西力欣;头孢呋辛",
+      "dosage_form": "片剂",
+      "spec_text": "0.25g*12片",
+      "package_ratio": 12,
+      "base_unit": "片"
+    },
+    {
+      "drug_code_his": "YP001001",
+      "drug_code_nhsa": "XJ000000000000000000009",
+      "generic_name": "氯化钠注射液",
+      "alias_names": "生理盐水;NS",
+      "dosage_form": "注射剂",
+      "spec_text": "0.9%*10支",
+      "package_ratio": 10,
+      "base_unit": "支"
+    },
+    {
+      "drug_code_his": "YP001100",
+      "drug_code_nhsa": "XJ000000000000000000010",
+      "generic_name": "阿莫西林胶囊",
+      "alias_names": "阿莫仙",
+      "dosage_form": "胶囊",
+      "spec_text": "0.5g*20粒",
+      "package_ratio": 20,
+      "base_unit": "粒"
+    },
+    {
+      "drug_code_his": "YP001101",
+      "drug_code_nhsa": "XJ000000000000000000011",
+      "generic_name": "阿莫西林颗粒",
+      "alias_names": "阿莫仙颗粒",
+      "dosage_form": "颗粒剂",
+      "spec_text": "0.125g*12袋",
+      "package_ratio": 12,
+      "base_unit": "袋"
+    }
+  ]
+}

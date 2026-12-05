@@ -1,0 +1,11 @@
+{
+  "total": 66,
+  "positive": 18,
+  "negative": 48,
+  "negative_ratio": 0.7273,
+  "annotators": [
+    "住院药房保管员",
+    "财务药品成本岗"
+  ],
+  "adjudicated": true
+}

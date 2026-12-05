@@ -1,0 +1,29 @@
+{
+  "case_id": "G-N-NORATIO004",
+  "input": {
+    "drug_text": "无换算基准药品4",
+    "drug_code_his": "YP000654",
+    "ledger": {
+      "quantity": 10,
+      "unit": "听",
+      "batch": "B01",
+      "event_time": "2026-11-18 21:00:00"
+    },
+    "vendor": {
+      "quantity": 10,
+      "unit": "粒",
+      "batch": "B01",
+      "event_time": "2026-11-18 22:00:00"
+    }
+  },
+  "expected_verdict": "不可判定",
+  "expected_basis": "R1",
+  "is_negative": true,
+  "annotation": {
+    "annotator_a": "不可判定",
+    "annotator_b": "不可判定",
+    "adjudicated": "不可判定",
+    "agreement": true,
+    "note": "包装比缺失"
+  }
+}
